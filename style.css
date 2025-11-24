@@ -1,0 +1,116 @@
+
+ 
+    :root {
+        --cor-primaria: #007bff; /* Azul vibrante */
+        --cor-secundaria: #28a745; /* Verde-água/Natureza */
+        --fundo-claro: #f8f9fa;
+        --sombra: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+    
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background-color: var(--fundo-claro);
+        margin: 0;
+        padding: 20px;
+        color: #333;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+    }
+
+    /* Contêiner Principal */
+    .container {
+        max-width: 600px;
+        width: 100%;
+        margin: auto;
+        padding: 30px;
+        background-color: white;
+        border-radius: 12px;
+        box-shadow: var(--sombra);
+    }
+
+    /* Títulos e Parágrafos */
+    h1 {
+        text-align: center;
+        color: var(--cor-primaria);
+        margin-bottom: 20px;
+        font-size: 2em;
+        border-bottom: 2px solid var(--cor-secundaria);
+        padding-bottom: 10px;
+    }
+    
+    p {
+        text-align: center;
+        margin-bottom: 25px;
+        font-size: 1.1em;
+        line-height: 1.5;
+    }
+
+    /* Elementos do Formulário */
+    label {
+        display: block;
+        margin-top: 15px;
+        font-weight: 600;
+        margin-bottom: 5px;
+        color: #555;
+    }
+
+    input[type="text"], 
+    input[type="email"], 
+    input[type="tel"], 
+    textarea {
+        width: 100%;
+        padding: 12px;
+        box-sizing: border-box;
+        border: 1px solid #ced4da;
+        border-radius: 6px;
+        transition: border-color 0.3s, box-shadow 0.3s;
+    }
+
+    input:focus, textarea:focus {
+        border-color: var(--cor-primaria);
+        box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+        outline: none;
+    }
+
+    textarea { 
+        resize: vertical; 
+        min-height: 120px; 
+    }
+
+    /* Botão de Envio */
+    button {
+        background-color: var(--cor-secundaria);
+        color: white;
+        padding: 12px 20px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        margin-top: 30px;
+        width: 100%;
+        font-size: 1.1em;
+        font-weight: bold;
+        transition: background-color 0.3s, transform 0.1s;
+    }
+
+    button:hover {
+        background-color: #1e7e34; /* Um verde um pouco mais escuro no hover */
+    }
+    
+    button:active {
+        transform: scale(0.99);
+    }
+    
+    /* Media Queries para Responsividade (melhor visualização em celulares) */
+    @media (max-width: 600px) {
+        body {
+            padding: 10px;
+            min-height: auto;
+        }
+        .container {
+            padding: 20px;
+            border-radius: 0;
+            box-shadow: none;
+        }
+    }
